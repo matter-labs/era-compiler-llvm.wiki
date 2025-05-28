@@ -1,12 +1,8 @@
 This document provides a full categorization of **all EVM opcodes**, sorted by whether they are:
 
-- `readnone` (stable, pure, constant after frame start)
+- readnone (stable, pure, constant after frame start)
 - volatile (may change due to external calls)
 - side-effecting (cause world-state changes)
-
-I'll also include relevant comments for each category to guide your LLVM-like intrinsic attribute modeling.
-
-I'll get back to you shortly with a clean and detailed breakdown!
 
 # EVM Opcode Stability Classification (Up to Cancun Fork)
 
